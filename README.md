@@ -59,7 +59,7 @@ Email **biasharasoftwares@gmail.com** with the subject **"Frontend task – Your
 - Your commit history (small, clear commits are better than one big upload)
 - Your note
 
-You may use AI tools, but **be ready to explain every line of your code** on the call. Shortlisted candidates will have a 30-minute call on **Saturday 12 December**.
+You may use AI tools, but **be ready to explain every line of your code** if we invite you to an interview.
 
 Good luck!
 
